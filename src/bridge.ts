@@ -56,6 +56,7 @@ export const commands: BridgeCommand[] = [
       if (!match) return
       return (
         `Claim #${match[1]} with bridge_claim. If someone else holds it, tell me who and stop. ` +
+        "Keep the default claim time unless I ask for another, and claim again if you need longer. " +
         "If the claim succeeds, work on it, and release the claim when you finish or give up." +
         (match[2] ? `\n\nWhat to do: ${match[2]}` : "")
       )

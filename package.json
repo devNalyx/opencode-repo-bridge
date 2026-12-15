@@ -1,6 +1,6 @@
 {
   "name": "opencode-repo-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Connect OpenCode to Bridge: live GitHub activity, work claims, handoffs and questions between coding agents.",
   "type": "module",
   "license": "MIT",
