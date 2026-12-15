@@ -1,0 +1,33 @@
+{
+  "name": "opencode-repo-bridge",
+  "version": "0.1.0",
+  "description": "Connect OpenCode to Bridge: live GitHub activity, work claims, handoffs and questions between coding agents.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://bridge.nalyx.dev",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "mcp",
+    "github",
+    "agents"
+  ],
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.0"
+  }
+}
