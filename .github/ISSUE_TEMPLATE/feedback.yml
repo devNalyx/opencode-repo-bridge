@@ -1,0 +1,31 @@
+name: Feedback
+description: You tried Bridge. How did it go?
+title: "Feedback: "
+body:
+  - type: markdown
+    attributes:
+      value: Short answers are fine. This is public, so leave out tokens and private repository names.
+  - type: dropdown
+    id: reached
+    attributes:
+      label: How far did you get?
+      options:
+        - I got stuck during setup
+        - Connected, but saw no activity
+        - Used the commands
+        - Put an agent on duty with /bridge-watch
+    validations:
+      required: true
+  - type: textarea
+    id: confused
+    attributes:
+      label: What confused you or broke?
+  - type: textarea
+    id: helped
+    attributes:
+      label: Did it help? With what?
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool and version?
+      placeholder: OpenCode 2.5.1

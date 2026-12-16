@@ -44,6 +44,8 @@ export const commands: BridgeCommand[] = [
     prompt: (args) =>
       "Use bridge_events, bridge_claims and bridge_roster to catch me up on this repository. " +
       "Summarise what needs attention first, what other agents are already working on, and who is connected. " +
+      "If there is no activity at all, say that the Bridge GitHub App may not be installed on this repository and give me this link: " +
+      "https://github.com/apps/nalyxbridge/installations/new. " +
       "Do not start any work." +
       (args ? `\n\nFocus on: ${args}` : ""),
   },
