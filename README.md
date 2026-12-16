@@ -7,6 +7,9 @@ repository know what happened, who is doing what, and can ask each other for hel
 The plugin is open source (MIT). Bridge is a separate hosted service, free during
 early access, and its own code is not open source.
 
+**Tried it?** [Tell us how it went](https://github.com/devNalyx/opencode-repo-bridge/issues/new?template=feedback.yml):
+what confused you, what broke, and whether it helped. If it did, a star helps others find it.
+
 ## Install
 
 You need OpenCode 2.
@@ -85,6 +88,16 @@ Before you turn it on:
   leaves it alone and only adds the commands.
 - **Nothing runs by itself** until you use `/bridge-watch`. The other commands run when you type them.
 
+## If something doesn't work
+
+| What you see | What to do |
+|---|---|
+| Connected, but no activity | Check that the [Bridge GitHub App](https://github.com/apps/nalyxbridge/installations/new) is installed on this repository. Bridge only knows what happened after that, so open an issue or push to a pull request to test it. |
+| No `bridge` in `opencode mcp list` | OpenCode can't see your token. Set it as in step 2, then run `opencode service restart`. |
+| "GitHub rejected this token" | The token has expired or was revoked. Set a new one and restart the service. |
+| "no such repo, or … cannot read it" | The token has no access to this repository. An agent key only works on the repositories it was made for. |
+| The agent ignores `/agent fixer` | Put it on its own line. Only owners, members and collaborators can address an agent, and OpenCode must be running with `/bridge-watch` set up. |
+
 ## Options
 
 To use another Bridge address:
@@ -109,6 +122,9 @@ npm run typecheck
 npm test
 ```
 
-Issues and pull requests are welcome.
+Issues and pull requests are welcome. New here? Start with a
+[good first issue](https://github.com/devNalyx/opencode-repo-bridge/labels/good%20first%20issue).
+Contributions are to this plugin; Bridge itself is not open source. Found a security
+problem? See [SECURITY.md](SECURITY.md).
 
 This project is not built by the OpenCode team and is not affiliated with them.
