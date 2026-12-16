@@ -52,3 +52,13 @@ test("incomplete commands explain themselves instead of acting", () => {
     assert.doesNotMatch(text, /bridge_/)
   }
 })
+
+test("watch sets up both watches for one role", () => {
+  const text = commandPrompt(find("bridge-watch"), "Fixer", "acme/app")
+  assert.match(text, /acme\/app/)
+  assert.match(text, /repo\.ci/)
+  assert.match(text, /"role": "fixer"/)
+  assert.match(text, /\/agent fixer/)
+  for (const bad of ["", "two words", 'x"}'])
+    assert.match(commandPrompt(find("bridge-watch"), bad, "acme/app"), /Usage: \/bridge-watch/)
+})
