@@ -128,3 +128,18 @@ Contributions are to this plugin; Bridge itself is not open source. Found a secu
 problem? See [SECURITY.md](SECURITY.md).
 
 This project is not built by the OpenCode team and is not affiliated with them.
+
+
+### Example permissions config for `/bridge-watch`
+
+To allow `/bridge-watch` to run unattended without interactive approval prompts, add a `permission` block to your `opencode.json`:
+
+```json
+{
+  "permission": {
+    "bash": "allow",
+    "edit": "allow",
+    "read": "allow"
+  }
+}
+```
